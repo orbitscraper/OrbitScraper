@@ -1,4 +1,4 @@
-# OrbitScraper — SERP API & MCP Server
+# OrbitScraper SERP API & MCP Server
 
 **Live search data for developers, applications, and AI agents.**
 
@@ -38,7 +38,7 @@ Choose the integration that fits your workflow:
 
 | Search engine | Availability |
 | --- | --- |
-| Google | Available — Standard and Advanced |
+| Google | Available  Standard and Advanced |
 | Bing | Coming soon |
 | DuckDuckGo | Coming soon |
 
@@ -175,7 +175,7 @@ OrbitScraper provides integration documentation for ChatGPT, Claude, Cursor, VS 
 https://mcp.orbitscraper.com/mcp
 ```
 
-### Quick Start — Cursor
+### Quick Start  Cursor
 
 Add the following configuration to `.cursor/mcp.json` and complete the sign-in when prompted:
 
